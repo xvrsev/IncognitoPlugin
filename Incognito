@@ -1,0 +1,4 @@
+Incognito/
+ ├─ src/main/java/com/xvrsev/incognito/Main.java
+ ├─ src/main/resources/plugin.yml
+ └─ pom.xml (jeśli używasz Mavena)
